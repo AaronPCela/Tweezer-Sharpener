@@ -58,7 +58,7 @@ A battery pack I believe would also work--Should you use one, you may have to kn
 To build the project `cd` into the firmware directory, set the target, and build:
 
 ```bash
-cd Tweezer-Sharpener
+cd Firmware/Tweezer-Sharpener
 idf.py set-target esp32c3
 idf.py build
 ```
@@ -76,7 +76,7 @@ idf.py build
 Connect the board and flash it with:
 
 ```bash
-cd Tweezer-Sharpener
+cd Firmware/Tweezer-Sharpener
 idf.py flash monitor
 ```
 
