@@ -9,8 +9,10 @@ It also includes the following:
 - Potentiometer speed control
 - OLED display
 - Power indicator
-- FreeCAD source model and exported STEP model
+- FreeCAD source model
 - KiCad schematic, PCB, Gerber, drill, and 3D library files
+
+All the files needed to print and manufacture are located in `.\Manufacture`.
 
 ### Main controller
 

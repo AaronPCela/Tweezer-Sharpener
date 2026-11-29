@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Connector_PinHeader_8.00mm") (type "KiCad") (uri "${KIPRJMOD}/Connector_PinHeader_8.00mm.pretty") (options "") (descr ""))
+)
