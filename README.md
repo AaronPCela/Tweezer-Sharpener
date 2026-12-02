@@ -1,5 +1,7 @@
 # Mini Tweezer Sharpener
 
+<img width="1036" height="908" alt="image" src="https://github.com/user-attachments/assets/308f521e-ed98-4d55-93d0-de7036d4c6ae" />
+
 A desk top tweezer sharpner. This repository includes a FreeCAD mechanical model, a KiCad PCB, and ESP32-C3 firmware that provides an OLED speed interface.
 
 It also includes the following:
@@ -13,6 +15,8 @@ It also includes the following:
 - KiCad schematic, PCB, Gerber, drill, and 3D library files
 
 All the files needed to print and manufacture are located in `.\Manufacture`.
+
+This is the PCB Schematic: [![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/AaronPCela/Tweezer-Sharpener/blob/main/PCB/Mini_Tweezer_Sharpner_KiCad/Mini_Tweezer_Sharpner_KiCad.kicad_pcb))
 
 ### Main controller
 
